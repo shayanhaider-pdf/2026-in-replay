@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161616">
+<title>2026 in Replay | Our year in conversations</title>
+<meta name="description" content="A private, animated atlas of our 2026 conversations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="experience" class="experience" aria-label="2026 conversation recap">
+  <div class="paper-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#start" id="home" aria-label="Back to beginning"><span class="mark">✳</span> <span>REPLAY<span class="year">/26</span></span></a>
+    <div class="top-title">THE FAMILY ACCOUNT · 2026 IN CONVERSATIONS</div>
+    <div class="top-actions"><button class="sound-btn" id="soundButton" aria-label="Enable sound" title="Enable sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4H4z"/><path d="m17 10 4 4m0-4-4 4"/></svg></button><button class="menu-btn" id="indexButton" aria-label="Open chapter index"><span class="menu-dot"></span> Chapters <span class="menu-count" id="chapterCount"></span></button></div>
+  </header>
+  <div class="main-stage">
+    <div class="visual" id="visual">
+      <canvas id="canvas" aria-hidden="true"></canvas>
+      <div class="scene-fallback" id="sceneFallback" aria-hidden="true"></div>
+      <div class="visual-top"><span id="sceneLabel">A PERSONAL ATLAS</span></div>
+      <div class="visual-bottom"><span id="sceneDetail">01 / 2026</span></div>
+    </div>
+    <section class="story" id="story" aria-live="polite">
+      <div class="story-inner" id="storyInner"></div>
+    </section>
+  </div>
+  <footer class="controls">
+    <div class="progress-area">
+      <div id="progressBar" class="progress" aria-label="Chapter progress"></div>
+      <div class="progress-caption"><span id="currentChapter"></span><span id="nextChapter"></span></div>
+    </div>
+    <div class="controls-right">
+      <button id="autoplay" class="icon-btn play-btn" aria-label="Play automatic recap" title="Play automatic recap"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+      <button id="previous" class="icon-btn" aria-label="Previous chapter" title="Previous chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button id="next" class="next-btn" aria-label="Next chapter"><span id="nextText">Start replay</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+  </footer>
+</main>
+<dialog id="indexDialog" class="index-dialog" aria-label="All chapters">
+  <div class="index-head"><div><p>THE MEMORY ATLAS</p><h2>Pick a moment.</h2></div><button id="closeIndex" aria-label="Close chapter index">×</button></div>
+  <div id="chapterList" class="chapter-list"></div>
+  <p class="method">Built from available 2026 conversations through 18 December. This is a curated retrospective, not an exhaustive usage-statistics export.</p>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
